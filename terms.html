@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Terms & Conditions — Answerino</title>
+<meta name="description" content="Done-for-you AI front office for 1–5 person home-service and auto shops. 24/7 answering, booking, and text-back. Call the live demo: (469) 840-6404.">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:#ffffff; --bg2:#f5f5f7; --surface:#ffffff; --surface2:#f5f5f7;
+  --ink:#1d1d1f; --ink2:#424245; --muted:#6e6e73;
+  --line:#d2d2d7; --line2:#e8e8ed;
+  --brand:#0066cc; --brand2:#0066cc; --brandDeep:#000000; --brandSoft:#f5f5f7;
+  --accent:#0071e3; --accent2:#0066cc; --accentSoft:#eef5fd;
+  --green:#248a3d;
+  --shadow-sm:0 2px 12px rgba(0,0,0,.06);
+  --shadow:0 12px 40px rgba(0,0,0,.08);
+  --shadow-phone:0 30px 80px rgba(0,0,0,.18),0 4px 16px rgba(0,0,0,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#000000; --bg2:#161617; --surface:#1d1d1f; --surface2:#161617;
+    --ink:#f5f5f7; --ink2:#d6d6da; --muted:#a1a1a6;
+    --line:#424245; --line2:#2d2d2f;
+    --brand:#2997ff; --brand2:#2997ff; --brandDeep:#000000; --brandSoft:#161617;
+    --accent:#0071e3; --accent2:#2997ff; --accentSoft:#12283d;
+    --green:#30d158;
+    --shadow-sm:0 2px 12px rgba(0,0,0,.4);
+    --shadow:0 12px 40px rgba(0,0,0,.5);
+    --shadow-phone:0 30px 80px rgba(0,0,0,.7),0 4px 16px rgba(0,0,0,.5);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Helvetica Neue",Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.47;letter-spacing:-.022em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--accent);color:#fff}
+a{color:var(--brand)}
+button,input,select,textarea{font-family:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.015em}
+p{margin:0}
+.wrap{max-width:1024px;margin:0 auto;padding:0 22px}
+.ic{width:1em;height:1em;flex:none;display:inline-block;vertical-align:-.12em}
+section{scroll-margin-top:64px}
+
+/* ---------- NAV ---------- */
+.topbar{position:sticky;top:0;z-index:40;background:color-mix(in srgb, var(--bg) 72%, transparent);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line2)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:52px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:600;font-size:19px;letter-spacing:-.02em}
+.logo-mark{width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center}
+.logo-mark svg{width:13px;height:13px}
+.logo em{font-style:normal;color:var(--muted)}
+.nav{display:none;gap:32px;font-size:13px;color:var(--ink2)}
+.nav a{text-decoration:none;color:inherit;padding:6px 0}
+.nav a:hover{color:var(--ink)}
+@media(min-width:900px){.nav{display:flex}}
+
+/* ---------- BUTTONS ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:12px 24px;border-radius:980px;font-weight:400;font-size:17px;text-decoration:none;border:0;cursor:pointer;transition:background .2s ease,opacity .2s ease;letter-spacing:-.022em;min-height:44px}
+.btn:active{opacity:.75}
+.btn-primary,.btn-dark,.btn-green{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-dark:hover,.btn-green:hover{background:#0077ed}
+.btn-outline{background:transparent;color:var(--brand);padding-left:8px;padding-right:8px}
+.btn-outline:hover{text-decoration:underline;text-underline-offset:3px}
+.btn-sm{padding:7px 16px;font-size:13px;min-height:32px}
+.btn-white{background:var(--accent);color:#fff}
+.btn-white:hover{background:#0077ed}
+
+/* ---------- HERO ---------- */
+.hero{padding:84px 0 96px;text-align:center}
+@media(max-width:700px){.hero{padding:56px 0 72px}}
+.hero-grid{display:block}
+.pill{display:inline-block;font-size:15px;font-weight:600;color:var(--accent2);line-height:1.4}
+.pill .dot-live{display:none}
+.pill b{font-weight:600}
+.hero h1{font-size:clamp(42px,7vw,80px);line-height:1.05;margin:14px auto 18px;max-width:880px}
+.hero h1 .serif{color:var(--muted)}
+.hero h1 .mark{white-space:normal}
+.hero h1 .mark svg{display:none}
+.hero-sub{font-size:clamp(19px,2.6vw,24px);line-height:1.38;color:var(--muted);max-width:760px;margin:0 auto}
+.hero-sub strong{color:var(--ink2);font-weight:600}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:6px 18px;margin:30px 0 14px;justify-content:center;align-items:center}
+.phone-big{font-weight:400}
+.micro{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:center}
+.micro span{display:inline-flex;align-items:center;gap:5px}
+.micro svg{width:13px;height:13px;color:var(--green)}
+.trust{margin:52px auto 0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line2);padding-top:26px;max-width:640px;text-align:center}
+.trust div{padding:0 10px}
+.trust b{display:block;font-size:28px;font-weight:600;letter-spacing:-.02em;line-height:1.15}
+.trust span{font-size:13px;color:var(--muted);line-height:1.4;display:block;margin-top:3px}
+@media(max-width:480px){.trust b{font-size:21px}.trust span{font-size:12px}}
+
+/* ---------- PHONE ---------- */
+.phone-wrap{position:relative;max-width:380px;margin:64px auto 0;width:100%}
+.floating{display:none}
+.phone{position:relative;background:#1d1d1f;border-radius:54px;padding:11px;box-shadow:var(--shadow-phone)}
+.phone-screen{background:#000;border-radius:44px;overflow:hidden;color:#f5f5f7}
+.notch{width:104px;height:26px;background:#1d1d1f;border-radius:0 0 16px 16px;margin:0 auto}
+.phone-head{padding:16px 20px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left}
+.ph-id{display:flex;align-items:center;gap:11px;min-width:0}
+.ph-avatar{width:38px;height:38px;border-radius:50%;background:#2d2d2f;display:grid;place-items:center;font-weight:600;font-size:16px;color:#f5f5f7;flex:none}
+.phone-head small{color:#a1a1a6;font-size:12px;display:block}
+.phone-head h3{color:#f5f5f7;font-size:15px;line-height:1.3;font-weight:600}
+.live{display:flex;align-items:center;gap:6px;color:#30d158;font-size:12px;font-weight:600;flex:none}
+.live i{width:7px;height:7px;border-radius:50%;background:#30d158;animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(48,209,88,.4)}70%{box-shadow:0 0 0 6px rgba(48,209,88,0)}100%{box-shadow:0 0 0 0 rgba(48,209,88,0)}}
+.wave{display:flex;align-items:center;gap:3px;height:24px;padding:0 20px 8px}
+.wave i{width:3px;border-radius:99px;background:#48484a;animation:eq 1.4s ease-in-out infinite alternate}
+.wave i:nth-child(3n){background:#2997ff}
+@keyframes eq{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+@media (prefers-reduced-motion: reduce){.wave i,.live i{animation:none}html{scroll-behavior:auto}}
+.transcript{padding:14px 16px 6px;display:flex;flex-direction:column;gap:8px;text-align:left}
+.bubble{max-width:86%;padding:10px 14px;border-radius:20px;font-size:14.5px;line-height:1.42;letter-spacing:-.01em}
+.bubble.ai{background:#1d1d1f;color:#f5f5f7;border-bottom-left-radius:6px;align-self:flex-start}
+.bubble.caller{background:#0a84ff;color:#fff;border-bottom-right-radius:6px;align-self:flex-end}
+.bubble.booked{background:#12291a;color:#d8f5e0}
+.bubble small{display:flex;align-items:center;gap:5px;font-size:11px;font-weight:600;opacity:.55;margin-bottom:2px}
+.bubble.booked small{opacity:1;color:#30d158}
+.phone-foot{padding:16px 16px 20px;display:grid;gap:10px}
+.call-btn{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--accent);color:#fff;text-decoration:none;padding:13px 14px;border-radius:980px;font-size:16px;transition:background .2s}
+.call-btn:hover{background:#0077ed}
+.phone-foot p{text-align:center;color:#a1a1a6;font-size:13px;line-height:1.45;padding:0 10px}
+
+/* ---------- SECTIONS ---------- */
+section{padding:110px 0}
+@media(max-width:700px){section{padding:76px 0}}
+.kicker{font-size:15px;font-weight:600;color:var(--accent2);margin-bottom:10px}
+.sec-head{max-width:780px;margin:0 auto;text-align:center}
+.sec-head h2{font-size:clamp(34px,5vw,56px);line-height:1.08}
+.sec-head h2 .serif{color:var(--muted)}
+.sec-head p{color:var(--muted);font-size:clamp(17px,2.2vw,21px);line-height:1.42;margin-top:16px}
+.sec-head.center{margin:0 auto;text-align:center}
+
+/* How it works */
+.grid3{display:grid;gap:40px;margin-top:64px}
+@media(min-width:880px){.grid3{grid-template-columns:repeat(3,1fr);gap:48px}}
+.step{text-align:left}
+.step-top{margin-bottom:12px}
+.num{font-size:14px;font-weight:600;color:var(--accent2)}
+.step-arrow{display:none}
+.step h3{font-size:21px;margin-bottom:8px}
+.step p{color:var(--muted);font-size:15.5px;line-height:1.55}
+.step p a{text-decoration:none}
+.step p a:hover{text-decoration:underline}
+
+/* ---------- DEMO ---------- */
+.demo-lab{background:var(--bg2)}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;justify-content:center;margin:48px auto 32px;background:color-mix(in srgb, var(--ink) 7%, transparent);border-radius:980px;padding:4px;width:fit-content;max-width:100%}
+@media(max-width:700px){.tabs{border-radius:22px}}
+.tab{border:0;background:transparent;color:var(--muted);padding:8px 16px;border-radius:980px;cursor:pointer;font-size:14px;min-height:36px;transition:background .2s,color .2s;display:inline-flex;align-items:center;gap:7px}
+.tab svg{width:14px;height:14px}
+.tab:hover{color:var(--ink)}
+.tab.active{background:var(--surface);color:var(--ink);box-shadow:0 1px 6px rgba(0,0,0,.12)}
+.two{display:grid;gap:20px;align-items:stretch}
+@media(min-width:920px){.two{grid-template-columns:1fr 1fr}}
+.script-box{background:var(--surface);border-radius:20px;padding:34px;display:flex;flex-direction:column}
+.script-box h3{font-size:21px;margin-bottom:10px}
+.script-line{padding:14px 0;border-bottom:1px solid var(--line2);font-size:15.5px;line-height:1.55;color:var(--ink2)}
+.script-line:last-of-type{border:0}
+.script-line b{color:var(--ink);font-weight:600}
+.script-box .btn-primary{margin-top:24px;align-self:flex-start;font-size:15px;padding:10px 20px}
+.form-card{background:var(--surface);border-radius:20px;padding:34px}
+.form-card h3{font-size:21px}
+.form-card>p{color:var(--muted);font-size:14px;margin-top:6px;line-height:1.55}
+.form-card label{font-size:13px;font-weight:600;display:block;margin:20px 0 6px}
+.form-card input,.form-card select{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:16px;appearance:none;min-height:48px}
+.form-card select{background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 20px) 55%,calc(100% - 15px) 55%;background-size:5px 5px;background-repeat:no-repeat}
+.form-card input:focus,.form-card select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px var(--accentSoft)}
+.help{font-size:13.5px;color:var(--muted);margin-top:12px;line-height:1.55}
+#previewLine{background:var(--bg2);border-radius:14px;padding:18px;color:var(--ink2);font-size:14.5px;line-height:1.6;margin-top:22px}
+#previewLine strong{color:var(--ink);font-weight:600}
+
+/* ---------- CALCULATOR ---------- */
+.calc{margin-top:64px}
+.calc-grid{display:grid;gap:44px}
+@media(min-width:880px){.calc-grid{grid-template-columns:1fr 1fr;align-items:center;gap:64px}}
+.range-block+.range-block{margin-top:30px}
+.range-row{display:flex;justify-content:space-between;align-items:baseline;font-size:15.5px;margin-bottom:6px}
+.range-row output{font-weight:600;font-size:16px}
+input[type=range]{width:100%;accent-color:var(--accent);min-height:32px;cursor:pointer}
+.result{background:var(--bg2);border-radius:20px;padding:38px;text-align:left}
+.result small{color:var(--muted);font-size:14px;font-weight:600}
+.result strong{display:block;font-size:clamp(48px,6vw,64px);font-weight:600;line-height:1.05;margin:8px 0 12px;letter-spacing:-.025em}
+.result p{color:var(--muted);font-size:15.5px;line-height:1.55}
+.result .btn-white{margin-top:24px;font-size:15px;padding:10px 20px}
+
+/* ---------- INCLUDED ---------- */
+.checklist{list-style:none;padding:0;margin:56px auto 0;max-width:880px;display:grid}
+@media(min-width:780px){.checklist{grid-template-columns:1fr 1fr;column-gap:56px}}
+.checklist li{border-top:1px solid var(--line2);padding:24px 0 24px 34px;position:relative;font-size:15.5px}
+.checklist li:before{content:"";position:absolute;left:0;top:27px;width:20px;height:20px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23248a3d' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");background-size:17px;background-position:center;background-repeat:no-repeat}
+@media (prefers-color-scheme: dark){.checklist li:before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2330d158' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}}
+.checklist li b{display:block;font-size:17px;font-weight:600;margin-bottom:4px}
+.checklist li span{color:var(--muted);font-size:14.5px;line-height:1.55;display:block}
+.notfor{background:var(--bg2);border-radius:20px;padding:30px 34px;margin:48px auto 0;max-width:880px;font-size:16px;line-height:1.6;color:var(--ink2);text-align:center}
+.notfor strong{color:var(--ink);font-weight:600}
+
+/* ---------- MOAT ---------- */
+.moat-sec{background:var(--bg)}
+.moat-grid{display:grid;gap:16px;margin-top:56px}
+@media(min-width:780px){.moat-grid{grid-template-columns:1fr 1fr}}
+.moat-tile{background:var(--bg2);border-radius:20px;padding:36px}
+.moat-tile .m-num{font-size:14px;font-weight:600;color:var(--accent2);display:block;margin-bottom:14px}
+.moat-tile h3{font-size:24px;line-height:1.2;margin-bottom:10px}
+.moat-tile p{color:var(--muted);font-size:15.5px;line-height:1.6}
+.moat-close{max-width:760px;margin:52px auto 0;text-align:center;font-size:clamp(19px,2.6vw,24px);line-height:1.42;color:var(--ink2)}
+.moat-close strong{color:var(--ink);font-weight:600}
+
+/* ---------- PRICING ---------- */
+.pricing-sec{background:var(--bg2)}
+.pricing-card{max-width:860px;margin:56px auto 0;background:var(--surface);border-radius:24px;padding:48px 40px 36px}
+@media(max-width:700px){.pricing-card{padding:36px 24px 28px}}
+.pricing-ribbon{color:var(--accent2);font-size:14px;font-weight:600;text-align:center;margin-bottom:28px}
+.pricing-ribbon b{font-weight:600}
+.pricing-top{display:grid;gap:36px}
+@media(min-width:780px){.pricing-top{grid-template-columns:1.15fr .85fr;gap:48px}}
+.price-label{font-size:14px;font-weight:600;color:var(--muted)}
+.price{font-size:72px;font-weight:600;line-height:1.05;letter-spacing:-.03em;margin:6px 0 8px}
+.price small{font-size:19px;font-weight:400;color:var(--muted);letter-spacing:-.02em}
+.strike{color:var(--muted);text-decoration:line-through}
+.free-tag{color:var(--green);font-weight:600}
+.includes-label{font-size:13px;font-weight:600;color:var(--muted);margin-top:30px}
+.includes{margin:12px 0 0;padding:0;list-style:none;color:var(--ink2);font-size:15.5px;line-height:1.5;display:grid}
+.includes li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line2)}
+.includes svg{width:16px;height:16px;color:var(--green);flex:none;margin-top:3px}
+.spots{background:var(--bg2);border-radius:18px;padding:28px;display:flex;flex-direction:column}
+.spots small{color:var(--muted);font-weight:600;font-size:13px}
+.spots b{font-size:26px;font-weight:600;letter-spacing:-.02em;margin-top:4px}
+.spots p{color:var(--muted);font-size:14.5px;margin-top:8px;line-height:1.6}
+.dots{display:flex;gap:6px;margin-top:auto;padding-top:24px}
+.dots i{flex:1;height:4px;border-radius:99px;background:var(--accent);display:block}
+.dots i.off{background:var(--line)}
+.spots .dots-note{font-size:12.5px;color:var(--muted);margin-top:10px}
+.pricing-foot{border-top:1px solid var(--line2);margin-top:36px;padding-top:24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;font-size:15px;color:var(--muted)}
+.pricing-foot .btn{font-size:15px;padding:10px 20px}
+
+/* ---------- TOM ---------- */
+.tom{display:grid;gap:40px;max-width:940px;margin:0 auto}
+@media(min-width:880px){.tom{grid-template-columns:320px 1fr;align-items:start;gap:56px}}
+.avatar{max-width:380px}
+.avatar img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:20px}
+.avatar .a-name{font-size:19px;font-weight:600;line-height:1.25;letter-spacing:-.02em;margin-top:16px}
+.avatar .a-role{font-size:14px;color:var(--muted);line-height:1.55;margin-top:2px}
+.tom .kicker{margin-bottom:8px}
+.tom h3{font-size:clamp(26px,3.4vw,34px);line-height:1.15;margin-bottom:14px}
+.tom p{color:var(--muted);font-size:16.5px;line-height:1.6}
+.windows{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px}
+.windows span{font-size:14px;color:var(--ink2);display:inline-flex;align-items:center;gap:7px}
+.windows svg{width:15px;height:15px;color:var(--muted)}
+
+/* ---------- FAQ ---------- */
+.faq-list{margin-top:48px}
+details{border-bottom:1px solid var(--line2)}
+details:first-child{border-top:1px solid var(--line2)}
+summary{cursor:pointer;font-weight:600;font-size:18px;padding:22px 44px 22px 0;min-height:44px;display:flex;align-items:center;position:relative;list-style:none;line-height:1.35}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:24px;font-weight:300;color:var(--muted);transition:transform .25s ease}
+details[open] summary:after{transform:translateY(-50%) rotate(45deg)}
+details p{color:var(--muted);padding:0 40px 24px 0;font-size:15.5px;line-height:1.65}
+
+/* ---------- FINAL ---------- */
+.final{background:#000;color:#f5f5f7;border-radius:24px;padding:88px 28px;text-align:center}
+@media(prefers-color-scheme:dark){.final{background:#161617}}
+.final h2{color:#f5f5f7;font-size:clamp(34px,5vw,54px);line-height:1.1}
+.final h2 .serif{color:#a1a1a6}
+.final p{color:#a1a1a6;max-width:560px;margin:18px auto 32px;font-size:19px;line-height:1.45}
+.final .btn-primary{font-size:17px;padding:13px 28px}
+.final .fine{margin:26px auto 0;font-size:13px;color:#6e6e73}
+footer{padding:28px 0 104px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line2)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center}
+footer a{color:var(--ink2);text-decoration:none}
+footer a:hover{text-decoration:underline}
+footer .legal-links{display:flex;gap:20px;flex-wrap:wrap}
+.sticky-call{position:fixed;left:14px;right:14px;bottom:calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:50;display:flex;gap:6px;padding:6px;background:color-mix(in srgb, var(--surface) 82%, transparent);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border:1px solid var(--line2);border-radius:980px;box-shadow:var(--shadow)}
+.sticky-call a{flex:1;text-align:center;padding:11px 10px;border-radius:980px;font-size:15px;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px}
+.sticky-call a svg{width:15px;height:15px}
+.sticky-call .a1{background:var(--accent);color:#fff}
+.sticky-call .a2{color:var(--brand)}
+@media(min-width:880px){.sticky-call{display:none}footer{padding-bottom:28px}}
+
+/* ---------- LEGAL PAGES (hash-routed views) ---------- */
+.legal{display:none;padding:64px 0 96px;scroll-margin-top:64px}
+.legal:target{display:block}
+main:has(>.legal:target)>:not(.legal){display:none}
+body:has(.legal:target) .sticky-call{display:none}
+body:has(.legal:target) footer{padding-bottom:28px}
+.legal-wrap{max-width:720px}
+.legal-back{display:inline-flex;align-items:center;gap:6px;font-size:15px;color:var(--brand);text-decoration:none}
+.legal-back:hover{text-decoration:underline;text-underline-offset:3px}
+.legal h1{font-size:clamp(38px,5.4vw,56px);line-height:1.08;margin:20px 0 10px}
+.legal-meta{color:var(--muted);font-size:15px}
+.legal-meta strong{color:var(--ink2);font-weight:600}
+.legal-card{border-top:1px solid var(--line2);margin-top:36px;padding-top:8px}
+.legal-card h2{font-size:21px;line-height:1.25;margin:36px 0 8px}
+.legal-card h2:first-child{margin-top:24px}
+.legal-card p,.legal-card li{color:var(--ink2);font-size:16px;line-height:1.65}
+.legal-card p+p{margin-top:10px}
+.legal-card ul{margin:8px 0 0;padding-left:20px}
+.legal-card li+li{margin-top:5px}
+.legal-card a{color:var(--brand);text-decoration:none}
+.legal-card a:hover{text-decoration:underline}
+.legal-callout{background:var(--bg2);border-radius:14px;padding:20px 22px;margin-top:16px}
+.legal-callout p{color:var(--ink);font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<section class="legal" id="terms" aria-labelledby="terms-title">
+    <div class="wrap legal-wrap">
+      <a class="legal-back" href="/"><span aria-hidden="true">←</span> Back to Answerino</a>
+      <h1 id="terms-title">Terms &amp; Conditions</h1>
+      <p class="legal-meta"><strong>Redbonnets LLC, doing business as Answerino</strong> · Effective December 8, 2026</p>
+      <div class="legal-card">
+        <h2>Agreement</h2>
+        <p>These Terms &amp; Conditions govern your use of answerino.com, the Answerino demo line, our text messaging program, and the Answerino service, all operated by <strong>Redbonnets LLC</strong>, doing business as Answerino (“Answerino,” “we,” “us”). By using any of them, you agree to these terms. If you become a paying Answerino customer, your signed service agreement controls where it differs from these terms.</p>
+
+        <h2>The service</h2>
+        <p>Answerino provides a done-for-you AI front office for home-service and auto shops: answering calls, booking appointments, and sending follow-up messages. The demo line at <a href="tel:+14698406404">(469) 840-6404</a> is a demonstration using a sample plumbing shop; bookings made on the demo line are illustrative and do not schedule a real service visit.</p>
+        <p>Answerino is not an emergency service. If you have an emergency — including gas leaks, fire, smoke, or sparking electrical equipment — hang up and call 911.</p>
+
+        <h2>SMS Terms</h2>
+        <p><strong>Program description.</strong> Redbonnets LLC, DBA Answerino, sends low-volume text messages to business owners who called Answerino's demo phone line or requested information about its AI phone-answering service. Messages include a link to book a free consultation call, appointment confirmations, and customer care replies.</p>
+        <p><strong>How you opt in.</strong> You opt in by initiating contact with us — for example, by calling the demo line, where the AI receptionist offers to text you a booking link and you agree verbally before the call ends — or by otherwise requesting information from Answerino. Consent to receive text messages is not a condition of purchasing anything.</p>
+        <p><strong>Message frequency and rates.</strong> Message frequency varies and messages are sent infrequently; message and data rates may apply to messages you send and receive, depending on your mobile carrier plan.</p>
+        <p><strong>Opting out and help.</strong> Reply <strong>STOP</strong> at any time to stop receiving text messages. Reply <strong>HELP</strong> for help, or contact us at <a href="mailto:tbusath@gmail.com">tbusath@gmail.com</a>. After you opt out, we will send one confirmation message and no further texts unless you opt in again.</p>
+        <p><strong>Carriers.</strong> Mobile carriers are not liable for delayed or undelivered messages. We may change the phone number or short code used to send messages, and we will notify you where required.</p>
+        <p>How we handle the information behind these messages is described in our <a href="#privacy">Privacy Policy</a>.</p>
+
+        <h2>Fees</h2>
+        <p>Pricing shown on this site — including the founding-client rate — applies as described at signup. Fees, billing, and cancellation for paying customers are set out in their service agreement with Redbonnets LLC.</p>
+
+        <h2>Acceptable use</h2>
+        <p>Don't misuse the demo line or the service: no unlawful, harassing, or fraudulent calls or messages; no attempts to disrupt, reverse-engineer, or overload the system; and no use of Answerino to send messages to people who have not agreed to receive them.</p>
+
+        <h2>AI limitations</h2>
+        <p>Answerino uses artificial intelligence to answer calls and book appointments. It is configured from the information each business provides, and while we work to keep it accurate, it can make mistakes. Businesses using Answerino are responsible for reviewing their bookings and summaries, and for the accuracy of the prices, hours, and policies they ask it to quote.</p>
+
+        <h2>Intellectual property</h2>
+        <p>The Answerino name, this website, and the service's software and content belong to Redbonnets LLC or its licensors. These terms don't grant you rights to them beyond using the service as intended.</p>
+
+        <h2>Disclaimers and limitation of liability</h2>
+        <p>The website, demo line, and service are provided “as is” without warranties of any kind, express or implied, to the fullest extent permitted by law. To the fullest extent permitted by law, Redbonnets LLC is not liable for indirect, incidental, or consequential damages arising from your use of the website, demo line, or text messaging program.</p>
+
+        <h2>Governing law</h2>
+        <p>These terms are governed by the laws of the State of Texas, without regard to its conflict-of-laws rules.</p>
+
+        <h2>Changes to these terms</h2>
+        <p>We may update these terms from time to time. The version posted on this page, with its effective date, is the current one, and continued use after a change means you accept the updated terms.</p>
+
+        <h2>Contact us</h2>
+        <p>Redbonnets LLC, DBA Answerino · Celina, Texas<br>Email: <a href="mailto:tbusath@gmail.com">tbusath@gmail.com</a> · Phone: <a href="tel:+14698406404">(469) 840-6404</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+<style>.legal{display:block !important} .sticky-call{display:none !important}</style>
+</body>
+</html>
